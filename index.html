@@ -1,526 +1,165 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Movement for Youth Development — MYD Ghana</title>
-  <meta name="description" content="MYD Ghana empowers young people through agriculture, governance, and peacebuilding across Northern Ghana. It's About Time." />
-  <link rel="stylesheet" href="style.css" />
-  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Movement for Youth Development — MYD Ghana</title>
+<meta name="description" content="MYD Ghana mobilises young Ghanaians to lead change in agriculture, governance and peacebuilding. Based in Tamale, working across Northern Ghana since 2019.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Movement for Youth Development — MYD Ghana">
+<meta property="og:description" content="It's about time for Ghana's youth. Agriculture, governance and peacebuilding across Northern Ghana.">
+<meta property="og:image" content="https://www.mydghana.org/assets/img/hero-bg.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 
-<!-- TOP BAR -->
-<div class="topbar">
-  📢 Youth Farm Project Cohort 2 applications are open — <a href="contact.html">Apply Now</a>
-</div>
+<div class="notice">Youth Farm Project Cohort 2 applications are open. <a href="https://yfp-myd.netlify.app/" target="_blank" rel="noopener">Apply now</a></div>
 
-<!-- NAV -->
-<nav class="nav transparent" id="mainNav">
-  <div class="nav__inner">
-    <a href="index.html" class="nav__logo">
-      <img src="assets/images/logo.png" alt="MYD Ghana Logo" />
-      <div class="nav__logo-text">
-        <span>MYD Ghana</span>
-        <span>It's About Time</span>
-      </div>
-    </a>
-    <div class="nav__links">
-      <a href="index.html">Home</a>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="">MYD Ghana</a>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
       <a href="about.html">About</a>
       <a href="programs.html">Programs</a>
       <a href="impact.html">Impact</a>
       <a href="team.html">Team</a>
-      <a href="contact.html" class="nav__cta">Get Involved</a>
-    </div>
-    <button class="nav__burger" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
+      <a class="btn" href="contact.html">Get involved</a>
+    </nav>
   </div>
-</nav>
+</header>
 
-<!-- MOBILE MENU -->
-<div class="nav__mobile">
-  <a href="index.html">Home</a>
-  <a href="about.html">About</a>
-  <a href="programs.html">Programs</a>
-  <a href="impact.html">Impact</a>
-  <a href="team.html">Team</a>
-  <a href="contact.html">Get Involved</a>
+<main>
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="label">Tamale, Northern Ghana · Since 2019</p>
+      <h1>It's about time for Ghana's <em>youth.</em></h1>
+      <p class="lead">We mobilise young Ghanaians to lead change in agriculture, governance and peacebuilding, in the communities where they live.</p>
+      <div class="actions">
+        <a class="btn" href="programs.html">Our programs</a>
+        <a class="btn ghost" href="contact.html">Volunteer with us</a>
+      </div>
+    </div>
+    <figure>
+      <img src="assets/img/hero-bg.jpg" alt="Young people taking part in an MYD Ghana programme in Northern Ghana">
+      <figcaption>MYD Ghana programme participants, Northern Ghana</figcaption>
+    </figure>
+  </div>
 </div>
 
-<!-- ============ HERO ============ -->
-<section class="hero">
-  <div class="hero__bg"></div>
-
-  <img class="hero__img" src="assets/images/hero-bg.jpg" alt="MYD Youth in the field">
-
-  <div class="hero__content">
-    <p class="hero__overline reveal">Movement for Youth Development · Tamale, Ghana</p>
-    <h1 class="hero__title reveal reveal-delay-1">
-      <em>It's About</em><br>Time for<br>Ghana's Youth.
-    </h1>
-    <p class="hero__body reveal reveal-delay-2">
-      We mobilise young Ghanaians to lead transformative change — in agriculture, governance, and peacebuilding. Founded 2019. Operating across Northern Ghana.
-    </p>
-    <div class="hero__actions reveal reveal-delay-3">
-      <a href="programs.html" class="btn btn--primary">
-        Our Programs
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </a>
-      <a href="contact.html" class="btn btn--outline">Volunteer With Us</a>
-    </div>
+<div class="facts">
+  <div class="wrap">
+    <div class="fact"><b>35,000+</b><span>young people reached</span></div>
+    <div class="fact"><b>5,000+</b><span>direct beneficiaries</span></div>
+    <div class="fact"><b>150+</b><span>volunteers</span></div>
+    <div class="fact"><b>1M+</b><span>reached by #YouthForPeace</span></div>
   </div>
+</div>
 
-  <!-- Floating stats — visible on desktop -->
-  <div class="hero__stats">
-    <div class="hero__stat reveal reveal-delay-1">
-      <div class="hero__stat-num" data-count="35,000+">35,000+</div>
-      <div class="hero__stat-label">Youth Reached</div>
+<section>
+  <div class="wrap">
+    <div class="head">
+      <h2>Four programs. One movement.</h2>
+      <p>Each one takes on a barrier that holds young Ghanaians back, from access to land to a voice in local government.</p>
     </div>
-    <div class="hero__stat reveal reveal-delay-2">
-      <div class="hero__stat-num" data-count="5,000+">5,000+</div>
-      <div class="hero__stat-label">Direct Beneficiaries</div>
-    </div>
-    <div class="hero__stat reveal reveal-delay-3">
-      <div class="hero__stat-num" data-count="150+">150+</div>
-      <div class="hero__stat-label">Volunteers</div>
+    <div>
+      <div class="prog"><span class="n">01</span><div><small>Flagship</small><h3>Youth Farm Project</h3></div><p>Climate-smart agriculture training, access to 50 acres of farmland per district, and agribusiness skills for young farmers.</p><a class="link" href="programs.html">Read more</a></div>
+      <div class="prog"><span class="n">02</span><div><small>Governance &amp; advocacy</small><h3>Meet-the-Mayor</h3></div><p>100 youth delegates aged 18–35 sit down with District Assembly mayors and hand over a Youth Manifesto as a policy petition.</p><a class="link" href="programs.html">Read more</a></div>
+      <div class="prog"><span class="n">03</span><div><small>Community resilience</small><h3>Youth in Peace &amp; Security</h3></div><p>Young peace ambassadors, and the #YouthForPeace campaign that reached over a million people on radio and TV before the 2024 elections.</p><a class="link" href="programs.html">Read more</a></div>
+      <div class="prog"><span class="n">04</span><div><small>Capacity development</small><h3>Volunteer Network</h3></div><p>More than 150 committed volunteers who deliver every MYD program across Tamale and Northern Ghana.</p><a class="link" href="contact.html">Join us</a></div>
     </div>
   </div>
 </section>
 
-<!-- Mobile stats strip (visible only on mobile, hidden on desktop) -->
-<div class="hero__stats-mobile">
-  <div class="hero__stat-m"><span>35K+</span> Youth Reached</div>
-  <div class="hero__stat-m"><span>5K+</span> Beneficiaries</div>
-  <div class="hero__stat-m"><span>150+</span> Volunteers</div>
-  <div class="hero__stat-m"><span>1M+</span> #YouthForPeace</div>
-</div>
-
-<!-- ============ MANDATES STRIP ============ -->
-<div class="mandates-strip">
-  <div class="mandates-strip__inner">
-    <div class="mandate-item reveal">
-      <div class="mandate-item__num">01</div>
-      <div class="mandate-item__title">Capacity Development</div>
-      <div class="mandate-item__body">Building skills, knowledge, and confidence in young Ghanaians to lead sustainable economic and social futures.</div>
+<section class="feature">
+  <div class="wrap">
+    <div class="pics">
+      <img src="assets/img/yfp-main.jpg" alt="Youth Farm Project participants" loading="lazy">
+      <img src="assets/img/yfp-training.jpg" alt="Farming training session" loading="lazy">
+      <img src="assets/img/yfp-farm.jpg" alt="Youth Farm Project farmland" loading="lazy">
     </div>
-    <div class="mandate-item reveal reveal-delay-1">
-      <div class="mandate-item__num">02</div>
-      <div class="mandate-item__title">Governance &amp; Advocacy</div>
-      <div class="mandate-item__body">Bridging youth voices with decision-makers to shape policies that reflect the next generation's needs.</div>
-    </div>
-    <div class="mandate-item reveal reveal-delay-2">
-      <div class="mandate-item__num">03</div>
-      <div class="mandate-item__title">Community Resilience</div>
-      <div class="mandate-item__body">Empowering communities to withstand social, environmental, and economic shocks through youth-led action.</div>
+    <div>
+      <p class="label">Flagship program</p>
+      <h2>The Youth Farm Project</h2>
+      <p>Ghana's average farmer is 55 years old, and young people are only about 5% of the farming workforce. We are changing that: training in climate-smart agriculture, securing land, and building agribusiness and financial skills.</p>
+      <div class="nums">
+        <div><b>100</b><span>pilot cohort</span></div>
+        <div><b>5</b><span>northern regions</span></div>
+        <div><b>50ac</b><span>per district</span></div>
+      </div>
+      <a class="btn" href="https://yfp-myd.netlify.app/" target="_blank" rel="noopener">Apply for YFP</a>
     </div>
   </div>
-</div>
+</section>
 
-<!-- ============ FEATURED: YOUTH FARM PROJECT ============ -->
-<div style="background: var(--cream);">
-  <div class="section">
-    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;">
-      <!-- Photo collage left -->
-      <div class="reveal">
-        <div class="collage">
-          <div class="collage__main img-slot">
-            <!-- REPLACE: <img src="assets/images/yfp-main.jpg" alt="Youth Farm Project" /> -->
-            <img src="assets/images/yfp-main.jpg" alt="Youth Farm Project" />
-          </div>
-          <div class="collage__sub img-slot">
-            <img src="assets/images/yfp-training.jpg" alt="YFP Training" />
-          </div>
-          <div class="collage__sub img-slot">
-            <img src="assets/images/yfp-farm.jpg" alt="YFP Farmland" />
-          </div>
-        </div>
-      </div>
-
-      <!-- Text right -->
-      <div>
-        <p class="section__overline reveal">Flagship Program</p>
-        <h2 class="section__title reveal reveal-delay-1">
-          Youth Farm<br><em>Project</em>
-        </h2>
-        <div class="divider reveal reveal-delay-1"></div>
-        <p class="section__body reveal reveal-delay-2">
-          Ghana's average farmer is 55 years old. Youth make up only 5% of the agricultural workforce. The Youth Farm Project is our answer — providing Climate-Smart Agriculture training, securing 50 acres of farmland per district, and equipping young people with agribusiness and financial literacy skills.
-        </p>
-        <div style="display: flex; gap: 32px; margin-top: 32px;" class="reveal reveal-delay-3">
-          <div>
-            <div style="font-family: var(--font-head); font-size: 2.2rem; font-weight: 700; color: var(--green);">100</div>
-            <div style="font-size: 0.78rem; color: var(--text-light); font-family: var(--font-mono); letter-spacing: 0.1em;">Pilot Cohort</div>
-          </div>
-          <div>
-            <div style="font-family: var(--font-head); font-size: 2.2rem; font-weight: 700; color: var(--green);">5</div>
-            <div style="font-size: 0.78rem; color: var(--text-light); font-family: var(--font-mono); letter-spacing: 0.1em;">Northern Regions</div>
-          </div>
-          <div>
-            <div style="font-family: var(--font-head); font-size: 2.2rem; font-weight: 700; color: var(--green);">50ac</div>
-            <div style="font-size: 0.78rem; color: var(--text-light); font-family: var(--font-mono); letter-spacing: 0.1em;">Per District</div>
-          </div>
-        </div>
-        <div class="reveal reveal-delay-4" style="margin-top: 40px; display: flex; gap: 16px; flex-wrap: wrap;">
-  <a href="contact.html" class="btn btn--green">
-    Apply for YFP
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-  </a>
-  <a href="https://yfp-myd.netlify.app/" target="_blank" class="btn btn--outline-dark">
-    Visit YFP Site
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left: 8px;"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-  </a>
-</div>
-      </div>
+<section>
+  <div class="wrap two">
+    <div>
+      <p class="label">Our vision</p>
+      <h2>A Ghana where every young person thrives.</h2>
+      <p>All young people with equal access to jobs and quality education, and driving positive change in their own communities.</p>
+      <a class="link" href="about.html">Our story</a>
+    </div>
+    <div>
+      <p class="label">Our mission</p>
+      <h2>Secure jobs. Promote education. Change mindsets.</h2>
+      <p>We create decent jobs, advocate for good governance and promote a positive mindset among young people. Founded July 2019.</p>
+      <a class="link" href="impact.html">See our impact</a>
     </div>
   </div>
-</div>
+</section>
 
-<!-- ============ IMPACT NUMBERS ============ -->
-<div class="impact-bar">
-  <div class="impact-bar__inner">
-    <div class="impact-num reveal">
-      <div class="impact-num__value" data-count="35,000+">35,000+</div>
-      <div class="impact-num__label">Youth Reached</div>
+<section class="give" id="donate">
+  <div class="wrap">
+    <div>
+      <p class="label">Support our work</p>
+      <h2>Fund youth-led change in Northern Ghana.</h2>
+      <p>Your gift pays for training, land access and advocacy. MYD is a registered non-profit based in Tamale, and GH₵ 100 trains one young person in climate-smart agriculture for a full season.</p>
     </div>
-    <div class="impact-num reveal reveal-delay-1">
-      <div class="impact-num__value" data-count="5,000+">5,000+</div>
-      <div class="impact-num__label">Direct Beneficiaries</div>
-    </div>
-    <div class="impact-num reveal reveal-delay-2">
-      <div class="impact-num__value" data-count="150+">150+</div>
-      <div class="impact-num__label">Volunteers</div>
-    </div>
-    <div class="impact-num reveal reveal-delay-3">
-      <div class="impact-num__value">1M+</div>
-      <div class="impact-num__label">#YouthForPeace Reach</div>
-    </div>
-    <div class="impact-num reveal reveal-delay-4">
-      <div class="impact-num__value">4.3M</div>
-      <div class="impact-num__label">National Goal (Agriculture)</div>
+    <div class="box">
+      <p>Give any amount you choose. You will pick the amount on the next page.</p>
+      <a class="btn" href="https://paystack.shop/pay/xq1r7x7emr" target="_blank" rel="noopener">Donate with Paystack</a>
+      <small>Mobile money and card accepted. Payments are processed securely by Paystack.</small>
     </div>
   </div>
-</div>
+</section>
+</main>
 
-<!-- ============ PROGRAMS GRID ============ -->
-<div style="background: var(--cream-dark); padding: 100px 40px;">
-  <div style="max-width: var(--max-w); margin: 0 auto;">
-    <div class="section__header reveal">
-      <p class="section__overline">What We Do</p>
-      <h2 class="section__title">Four Programs.<br><em>One Movement.</em></h2>
-      <p class="section__body">Each program directly tackles a critical barrier facing young Ghanaians — from land access to peace, from governance to skills.</p>
-    </div>
-
-    <div class="programs-grid reveal">
-  
-  <!-- YFP Card -->
-  <a href="programs.html#yfp" class="program-card" style="border-top: 3px solid #2d6a4f;">
-    <div class="program-card__icon" style="font-size: 2.4rem; margin-bottom: 16px;">🌱</div>
-    <div class="program-card__tag" style="background: rgba(45,106,79,0.1); color: #2d6a4f;">Flagship Program</div>
-    <h3 class="program-card__title">Youth Farm Project</h3>
-    <p class="program-card__body">Climate-Smart Agriculture training, 50-acre land access per district, and agribusiness skills for 1000 youth across 5 Northern regions.</p>
-    <div style="display: flex; gap: 24px; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border);">
+<footer>
+  <div class="wrap">
+    <div class="cols">
       <div>
-        <div style="font-family: var(--font-head); font-size: 1.8rem; font-weight: 700; color: #2d6a4f;">100</div>
-        <div style="font-size: 0.65rem; color: var(--text-light); text-transform: uppercase; letter-spacing: 0.08em;">Youth Enrolled</div>
+        <p class="tag">It's about time.</p>
+        <p>Movement for Youth Development, founded in July 2019 by young changemakers. Registered non-profit (LBG), operating as Betterway Group.</p>
       </div>
       <div>
-        <div style="font-family: var(--font-head); font-size: 1.8rem; font-weight: 700; color: #2d6a4f;">5</div>
-        <div style="font-size: 0.65rem; color: var(--text-light); text-transform: uppercase; letter-spacing: 0.08em;">Regions</div>
+        <h4>Explore</h4>
+        <a href="about.html">About</a><a href="programs.html">Programs</a><a href="impact.html">Impact</a><a href="team.html">Team</a><a href="contact.html">Get involved</a>
       </div>
       <div>
-        <div style="font-family: var(--font-head); font-size: 1.8rem; font-weight: 700; color: #2d6a4f;">50ac</div>
-        <div style="font-size: 0.65rem; color: var(--text-light); text-transform: uppercase; letter-spacing: 0.08em;">Per District</div>
-      </div>
-    </div>
-    <div class="program-card__link" style="margin-top: 16px; color: #2d6a4f;">Explore Program →</div>
-  </a>
-
-  <!-- MTM Card -->
-  <a href="programs.html#mtm" class="program-card" style="border-top: 3px solid #e9a825;">
-    <div class="program-card__icon" style="font-size: 2.4rem; margin-bottom: 16px;">🏛️</div>
-    <div class="program-card__tag" style="background: rgba(233,168,37,0.1); color: #b8860b;">Governance & Advocacy</div>
-    <h3 class="program-card__title">Meet-the-Mayor Conference</h3>
-    <p class="program-card__body">100 youth delegates aged 18–35 engage directly with District Assembly Mayors, producing a formal Youth Manifesto submitted as policy petition.</p>
-    <div style="display: flex; gap: 24px; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border);">
-      <div>
-        <div style="font-family: var(--font-head); font-size: 1.8rem; font-weight: 700; color: #e9a825;">100</div>
-        <div style="font-size: 0.65rem; color: var(--text-light); text-transform: uppercase; letter-spacing: 0.08em;">Delegates</div>
+        <h4>Follow</h4>
+        <a href="https://facebook.com/mydghana" target="_blank" rel="noopener">Facebook</a><a href="https://instagram.com/mydghana" target="_blank" rel="noopener">Instagram</a><a href="https://linkedin.com/company/mydghana" target="_blank" rel="noopener">LinkedIn</a><a href="https://twitter.com/mydghana" target="_blank" rel="noopener">X (Twitter)</a>
       </div>
       <div>
-        <div style="font-family: var(--font-head); font-size: 1.8rem; font-weight: 700; color: #e9a825;">5</div>
-        <div style="font-size: 0.65rem; color: var(--text-light); text-transform: uppercase; letter-spacing: 0.08em;">Breakout Themes</div>
+        <h4>Contact</h4>
+        <a href="mailto:info@mydghana.org">info@mydghana.org</a>
+        <a href="tel:+233246086183">+233 246 086 183</a>
+        <p>Old State Construction Building, Tamale, Ghana</p>
       </div>
     </div>
-    <div class="program-card__link" style="margin-top: 16px; color: #e9a825;">Explore Program →</div>
-  </a>
-
-  <!-- YPS Card -->
-  <a href="programs.html#yps" class="program-card" style="border-top: 3px solid #7b2d8b;">
-    <div class="program-card__icon" style="font-size: 2.4rem; margin-bottom: 16px;">✌️</div>
-    <div class="program-card__tag" style="background: rgba(123,45,139,0.1); color: #7b2d8b;">Community Resilience</div>
-    <h3 class="program-card__title">Youth in Peace & Security</h3>
-    <p class="program-card__body">Training youth as peace ambassadors. #YouthForPeace campaign reached 1M+ people via radio and TV ahead of Ghana's 2024 general elections.</p>
-    <div style="display: flex; gap: 24px; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border);">
-      <div>
-        <div style="font-family: var(--font-head); font-size: 1.8rem; font-weight: 700; color: #7b2d8b;">1M+</div>
-        <div style="font-size: 0.65rem; color: var(--text-light); text-transform: uppercase; letter-spacing: 0.08em;">People Reached</div>
-      </div>
-      <div>
-        <div style="font-family: var(--font-head); font-size: 1.8rem; font-weight: 700; color: #7b2d8b;">3</div>
-        <div style="font-size: 0.65rem; color: var(--text-light); text-transform: uppercase; letter-spacing: 0.08em;">Media Outlets</div>
-      </div>
-    </div>
-    <div class="program-card__link" style="margin-top: 16px; color: #7b2d8b;">Explore Program →</div>
-  </a>
-
-  <!-- Volunteer Card -->
-  <a href="programs.html#volunteers" class="program-card" style="border-top: 3px solid #d4842a;">
-    <div class="program-card__icon" style="font-size: 2.4rem; margin-bottom: 16px;">🤝</div>
-    <div class="program-card__tag" style="background: rgba(212,132,42,0.1); color: #d4842a;">Capacity Development</div>
-    <h3 class="program-card__title">Volunteer Network</h3>
-    <p class="program-card__body">150+ committed changemakers forming the backbone of all MYD program delivery across Tamale and Northern Ghana.</p>
-    <div style="display: flex; gap: 24px; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border);">
-      <div>
-        <div style="font-family: var(--font-head); font-size: 1.8rem; font-weight: 700; color: #d4842a;">150+</div>
-        <div style="font-size: 0.65rem; color: var(--text-light); text-transform: uppercase; letter-spacing: 0.08em;">Volunteers</div>
-      </div>
-      <div>
-        <div style="font-family: var(--font-head); font-size: 1.8rem; font-weight: 700; color: #d4842a;">All</div>
-        <div style="font-size: 0.65rem; color: var(--text-light); text-transform: uppercase; letter-spacing: 0.08em;">Programs</div>
-      </div>
-    </div>
-    <div class="program-card__link" style="margin-top: 16px; color: #d4842a;">Join the Network →</div>
-  </a>
-
-</div>
-
-    <div style="text-align: center; margin-top: 48px;" class="reveal">
-      <a href="programs.html" class="btn btn--green">All Programs →</a>
-    </div>
-  </div>
-</div>
-
-<!-- ============ VISION / MISSION ============ -->
-<div class="vm-split">
-  <div class="vm-panel vm-panel--dark">
-    <div class="vm-panel__label reveal">Our Vision</div>
-    <h2 class="vm-panel__title reveal reveal-delay-1">A Ghana Where<br><em>Every Young<br>Person Thrives.</em></h2>
-    <p class="vm-panel__body reveal reveal-delay-2">
-      We envision a Ghana where all young people have equal access to economic opportunities, quality education, and are drivers of positive change in their communities.
-    </p>
-    <div style="margin-top: 40px;" class="reveal reveal-delay-3">
-      <a href="about.html" class="btn btn--outline">Our Story →</a>
-    </div>
-  </div>
-  <div class="vm-panel vm-panel--light">
-    <div class="vm-panel__label reveal" style="color: var(--gold);">Our Mission</div>
-    <h2 class="vm-panel__title reveal reveal-delay-1">Secure Jobs.<br>Promote Education.<br><em>Change Mindsets.</em></h2>
-    <p class="vm-panel__body reveal reveal-delay-2">
-      Our mission is to secure and create decent jobs, promote education, advocate for good governance, and influence a positive mindset for young people in Ghana. Founded July 2019. Operating as dba Betterway Group.
-    </p>
-    <div style="margin-top: 40px;" class="reveal reveal-delay-3">
-      <a href="impact.html" class="btn btn--outline-dark">See Our Impact →</a>
-    </div>
-  </div>
-</div>
-
-<!-- ============ DONATE ============ -->
-<div class="donate-section" id="donate">
-  <div class="donate-section__inner">
-
-    <div class="donate-section__left reveal">
-      <p class="section__overline" style="color: var(--gold);">Support Our Work</p>
-      <h2 class="donate-section__title">
-        Fuel Youth-Led<br><em>Change in Ghana.</em>
-      </h2>
-      <div class="divider"></div>
-      <p class="donate-section__body">
-        Every contribution directly funds training, land access, and advocacy for young people across Northern Ghana. MYD is a registered non-profit — your donation makes a measurable difference.
-      </p>
-      <div class="donate-section__trust reveal reveal-delay-2">
-        <div class="donate-trust-item">
-          <span class="donate-trust-icon">✅</span>
-          <span>Registered Non-Profit (LBG) · Betterway Group</span>
-        </div>
-        <div class="donate-trust-item">
-          <span class="donate-trust-icon">📍</span>
-          <span>Tamale, Northern Ghana · Founded 2019</span>
-        </div>
-        <div class="donate-trust-item">
-          <span class="donate-trust-icon">🌱</span>
-          <span>35,000+ youth reached since inception</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="donate-section__right reveal reveal-delay-1">
-      <div class="donate-card">
-        <p class="donate-card__label">Choose an amount</p>
-        <div class="donate-amounts">
-          <button class="donate-amt" onclick="setAmount(20)">GH₵ 20</button>
-          <button class="donate-amt" onclick="setAmount(50)">GH₵ 50</button>
-          <button class="donate-amt donate-amt--active" onclick="setAmount(100)">GH₵ 100</button>
-          <button class="donate-amt" onclick="setAmount(200)">GH₵ 200</button>
-          <button class="donate-amt" onclick="setAmount(500)">GH₵ 500</button>
-          <button class="donate-amt donate-amt--custom" onclick="focusCustom()">Custom</button>
-        </div>
-        <div class="donate-custom-wrap">
-          <span class="donate-custom-prefix">GH₵</span>
-          <input type="number" id="customAmount" class="donate-custom-input" placeholder="Enter amount" min="1" />
-        </div>
-        <p class="donate-card__label" style="margin-top: 24px;">Your donation supports</p>
-        <div class="donate-impact" id="donateImpact">
-          GH₵ 100 trains one youth in Climate-Smart Agriculture for a full season.
-        </div>
-        <a href="https://paystack.shop/pay/xq1r7x7emr" target="_blank" rel="noopener" class="btn btn--primary donate-btn" id="donateBtn">
-          Donate Now
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-        <p class="donate-card__footnote">Secured by Paystack · MoMo &amp; Card accepted</p>
-      </div>
-    </div>
-
-  </div>
-</div>
-
-<!-- ============ CTA ============ -->
-<div class="cta-section">
-  <div class="cta-section__inner">
-    <p style="font-family: var(--font-mono); font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 20px;" class="reveal">Join the Movement</p>
-    <h2 class="cta-section__title reveal reveal-delay-1">
-      Ready to Make a<br><em>Difference?</em>
-    </h2>
-    <p class="cta-section__body reveal reveal-delay-2">
-      Volunteer, partner, or donate. Every contribution fuels youth-led transformation across Northern Ghana.
-    </p>
-    <div class="cta-section__actions reveal reveal-delay-3">
-      <a href="contact.html" class="btn btn--primary">Get Involved →</a>
-      <a href="contact.html#partner" class="btn btn--outline">Partner With Us</a>
-    </div>
-  </div>
-</div>
-
-<!-- ============ FOOTER ============ -->
-<footer class="footer">
-  <div class="footer__inner">
-    <div class="footer__top">
-      <div>
-        <img src="assets/images/logo.png" alt="MYD Ghana" class="footer__brand-logo" />
-        <p class="footer__brand-tagline">"It's About Time"</p>
-        <p class="footer__brand-body">The Movement for Youth Development (MYD) was founded in July 2019 by young changemakers dedicated to channelling Ghana's greatest untapped resource — its youth.</p>
-      </div>
-      <div>
-        <p class="footer__col-title">Navigate</p>
-        <div class="footer__links">
-          <a href="index.html">Home</a>
-          <a href="about.html">About MYD</a>
-          <a href="programs.html">Programs</a>
-          <a href="impact.html">Our Impact</a>
-          <a href="team.html">The Team</a>
-          <a href="contact.html">Contact</a>
-        </div>
-      </div>
-      <div>
-        <p class="footer__col-title">Programs</p>
-        <div class="footer__links">
-          <a href="programs.html#yfp">Youth Farm Project</a>
-          <a href="programs.html#mtm">Meet-the-Mayor</a>
-          <a href="programs.html#yps">Youth in Peace &amp; Security</a>
-          <a href="programs.html#volunteers">Volunteer Program</a>
-        </div>
-      </div>
-      <div>
-        <p class="footer__col-title">Contact Us</p>
-        <div class="footer__contact-item">
-          <span>📧</span>
-          <span><a href="mailto:info@mydghana.org" style="color: var(--gold);">info@mydghana.org</a></span>
-        </div>
-        <div class="footer__contact-item">
-          <span>📞</span>
-          <span><a href="tel:+233246086183" style="color: rgba(255,255,255,0.65);">+233 246 086 183</a></span>
-        </div>
-        <div class="footer__contact-item">
-          <span>📍</span>
-          <span>Old State Construction Building, Tamale, Ghana</span>
-        </div>
-        <div class="footer__contact-item">
-          <span>🌐</span>
-          <span><a href="http://www.mydghana.org" target="_blank" style="color: rgba(255,255,255,0.65);">www.mydghana.org</a></span>
-        </div>
-      </div>
-    </div>
-
-    <div class="footer__bottom">
-      <p class="footer__copy">© 2025 Movement for Youth Development (MYD Ghana) · dba Betterway Group. All rights reserved.</p>
-      <div class="footer__social">
-  <!-- Facebook -->
-  <a href="https://facebook.com/mydghana" target="_blank" rel="noopener" title="Facebook">
-    <svg viewBox="0 0 24 24" fill="currentColor" stroke="none">
-      <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
-    </svg>
-  </a>
-  <!-- X / Twitter -->
-  <a href="https://twitter.com/mydghana" target="_blank" rel="noopener" title="X / Twitter">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
-      <path d="M4 4l16 16M4 20L20 4"/>
-    </svg>
-  </a>
-  <!-- LinkedIn -->
-  <a href="https://linkedin.com/company/mydghana" target="_blank" rel="noopener" title="LinkedIn">
-    <svg viewBox="0 0 24 24" fill="currentColor" stroke="none">
-      <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/>
-      <path d="M2 9h4v12H2z"/>
-      <circle cx="4" cy="4" r="2"/>
-    </svg>
-  </a>
-  <!-- Instagram -->
-  <a href="https://instagram.com/mydghana" target="_blank" rel="noopener" title="Instagram">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none"/>
-      <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
-      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-    </svg>
-  </a>
-</div>
-    </div>
+    <p class="legal">© 2026 Movement for Youth Development (MYD Ghana), dba Betterway Group. All rights reserved.</p>
   </div>
 </footer>
 
 <script>
-  const impacts = {
-    20: "GH₵ 20 covers transport for a youth delegate to attend a Meet-the-Mayor conference.",
-    50: "GH₵ 50 provides a volunteer with training materials for one full program cycle.",
-    100: "GH₵ 100 trains one youth in Climate-Smart Agriculture for a full season.",
-    200: "GH₵ 200 sponsors two youth to participate in MYD's Peace & Security program.",
-    500: "GH₵ 500 funds a full community outreach event reaching 100+ young people."
-  };
-
-  function setAmount(val) {
-    document.querySelectorAll('.donate-amt').forEach(b => b.classList.remove('donate-amt--active'));
-    event.currentTarget.classList.add('donate-amt--active');
-    document.getElementById('customAmount').value = '';
-    document.getElementById('donateImpact').textContent = impacts[val] || impacts[100];
-  }
-
-  function focusCustom() {
-    document.querySelectorAll('.donate-amt').forEach(b => b.classList.remove('donate-amt--active'));
-    event.currentTarget.classList.add('donate-amt--active');
-    document.getElementById('customAmount').focus();
-  }
-
-  document.getElementById('customAmount')?.addEventListener('input', function() {
-    const v = parseInt(this.value);
-    if (v >= 500) document.getElementById('donateImpact').textContent = impacts[500];
-    else if (v >= 200) document.getElementById('donateImpact').textContent = impacts[200];
-    else if (v >= 100) document.getElementById('donateImpact').textContent = impacts[100];
-    else if (v >= 50) document.getElementById('donateImpact').textContent = impacts[50];
-    else if (v >= 20) document.getElementById('donateImpact').textContent = impacts[20];
-    else document.getElementById('donateImpact').textContent = "Every cedi counts — thank you for supporting MYD Ghana.";
-  });
+var b=document.getElementById('menu'),n=document.getElementById('nav');
+b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
 </script>
-
-<script src="main.js"></script>
 </body>
 </html>
