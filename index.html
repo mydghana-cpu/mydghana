@@ -11,9 +11,8 @@
 <meta property="og:image" content="https://www.mydghana.org/assets/img/hero-bg.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/img/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#0c2a22">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
@@ -22,7 +21,7 @@
 
 <header>
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="">MYD Ghana</a>
+    <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="" width="400" height="400">MYD Ghana</a>
     <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav">
       <a href="about.html">About</a>
@@ -38,16 +37,16 @@
 <div class="hero">
   <div class="wrap">
     <div>
-      <p class="label">Tamale, Northern Ghana · Since 2019</p>
-      <h1>It’s about time for Ghana’s <em>youth.</em></h1>
-      <p class="lead">We mobilise young Ghanaians to lead change in agriculture, governance and peacebuilding, in the communities where they live.</p>
+      
+      <h1>It’s about time for Ghana’s <span class="circled">youth.<svg viewBox="0 0 200 90" preserveAspectRatio="none" aria-hidden="true"><path d="M150 10C90-2 8 12 6 46s52 40 104 38 88-18 84-42S140 8 70 14"/></svg></span></h1>
+      <p class="lead">We mobilise young Ghanaians to lead change in agriculture, governance and peacebuilding, in the communities where they live. Based in Tamale since 2019.</p>
       <div class="actions">
         <a class="btn" href="programs.html">Our programs</a>
         <a class="btn ghost" href="contact.html">Volunteer with us</a>
       </div>
     </div>
     <figure>
-      <img src="assets/img/hero-bg.jpg" alt="Young people taking part in an MYD Ghana programme in Northern Ghana">
+      <img src="assets/img/hero-bg.jpg" alt="Young people taking part in an MYD Ghana programme in Northern Ghana" width="1920" height="1280">
       <figcaption>MYD Ghana programme participants, Northern Ghana</figcaption>
     </figure>
   </div>
@@ -69,10 +68,10 @@
       <p>Each one takes on a barrier that holds young Ghanaians back, from access to land to a voice in local government.</p>
     </div>
     <div>
-      <div class="prog"><span class="n">01</span><div><small>Flagship</small><h3>Youth Farm Project</h3></div><p>Climate-smart agriculture training, access to 50 acres of farmland per district, and agribusiness skills for young farmers.</p><a class="link" href="programs.html">Read more</a></div>
-      <div class="prog"><span class="n">02</span><div><small>Governance &amp; advocacy</small><h3>Meet-the-Mayor</h3></div><p>100 youth delegates aged 18–35 sit down with District Assembly mayors and hand over a Youth Manifesto as a policy petition.</p><a class="link" href="programs.html">Read more</a></div>
-      <div class="prog"><span class="n">03</span><div><small>Community resilience</small><h3>Youth in Peace &amp; Security</h3></div><p>Young peace ambassadors, and the #YouthForPeace campaign that reached over a million people on radio and TV before the 2024 elections.</p><a class="link" href="programs.html">Read more</a></div>
-      <div class="prog"><span class="n">04</span><div><small>Capacity development</small><h3>Volunteer Network</h3></div><p>More than 150 committed volunteers who deliver every MYD program across Tamale and Northern Ghana.</p><a class="link" href="contact.html">Join us</a></div>
+      <div class="prog"><div><h3>Youth Farm Project</h3><span>Flagship</span></div><p>Climate-smart agriculture training, access to 50 acres of farmland per district, and agribusiness skills for young farmers.</p><a class="link" href="programs.html">Read more</a></div>
+      <div class="prog"><div><h3>Meet-the-Mayor</h3><span>Governance &amp; advocacy</span></div><p>100 youth delegates aged 18–35 sit down with District Assembly mayors and hand over a Youth Manifesto as a policy petition.</p><a class="link" href="programs.html">Read more</a></div>
+      <div class="prog"><div><h3>Youth in Peace &amp; Security</h3><span>Community resilience</span></div><p>Young peace ambassadors, and the #YouthForPeace campaign that reached over a million people on radio and TV before the 2024 elections.</p><a class="link" href="programs.html">Read more</a></div>
+      <div class="prog"><div><h3>Volunteer Network</h3><span>Capacity development</span></div><p>More than 150 committed volunteers who deliver every MYD program across Tamale and Northern Ghana.</p><a class="link" href="contact.html">Join us</a></div>
     </div>
   </div>
 </section>
@@ -80,12 +79,12 @@
 <section class="feature">
   <div class="wrap">
     <div class="pics">
-      <img src="assets/img/yfp-main.jpg" alt="Youth Farm Project participants" loading="lazy">
-      <img src="assets/img/yfp-training.jpg" alt="Farming training session" loading="lazy">
-      <img src="assets/img/yfp-farm.jpg" alt="Youth Farm Project farmland" loading="lazy">
+      <img src="assets/img/yfp-main.jpg" alt="Youth Farm Project participants" loading="lazy" width="1400" height="933">
+      <img src="assets/img/yfp-training.jpg" alt="Farming training session" loading="lazy" width="1400" height="933">
+      <img src="assets/img/yfp-farm.jpg" alt="Youth Farm Project farmland" loading="lazy" width="1050" height="1400">
     </div>
     <div>
-      <p class="label">Flagship program</p>
+      
       <h2>The Youth Farm Project</h2>
       <p>Ghana’s average farmer is 55 years old, and young people are only about 5% of the farming workforce. We are changing that: training in climate-smart agriculture, securing land, and building agribusiness and financial skills.</p>
       <div class="nums">
@@ -101,13 +100,13 @@
 <section>
   <div class="wrap two">
     <div>
-      <p class="label">Our vision</p>
+      
       <h2>A Ghana where every young person thrives.</h2>
       <p>All young people with equal access to jobs and quality education, and driving positive change in their own communities.</p>
       <a class="link" href="about.html">Our story</a>
     </div>
     <div>
-      <p class="label">Our mission</p>
+      
       <h2>Secure jobs. Promote education. Change mindsets.</h2>
       <p>We create decent jobs, advocate for good governance and promote a positive mindset among young people. Founded July 2019.</p>
       <a class="link" href="impact.html">See our impact</a>
@@ -118,7 +117,7 @@
 <section class="give" id="donate">
   <div class="wrap">
     <div>
-      <p class="label">Support our work</p>
+      
       <h2>Fund youth-led change in Northern Ghana.</h2>
       <p>Your gift pays for training, land access and advocacy. MYD is a registered non-profit based in Tamale, and GH₵ 100 trains one young person in climate-smart agriculture for a full season.</p>
     </div>
